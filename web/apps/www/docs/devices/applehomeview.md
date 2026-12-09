@@ -6,7 +6,7 @@
 - **Year**: `2026`
 - **Chip**: `Apple A18`
 - **Software**
-  - `homeOS 27.2 → 27.2`
+  - `homeOS 27.2 → 27.3`
 - **Internal Names**
   -  `J490AP`
   -  `J491AP`

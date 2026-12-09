@@ -72,15 +72,15 @@
   -  `audio.spatial`
 - **Internal Names**
   -  `B515AP`
+  -  `B515cAP`
 - **A Numbers**
   -  `A2096`
   -  `A3184`
 - **Identifiers**
   -  `AirPodsMax1,1`
-  -  `AirPodsMax1,2`
-  -  `iProd8,6`
   -  `Device1,8202`
   -  `Device1,8223`
+  -  `iProd8,6`
 
 ## AirPods (3rd Gen)
 - **Family**: `AirPods`
@@ -109,7 +109,7 @@
 - **Year**: `2022`
 - **Chip**: `Apple H2`
 - **Software**
-  - `AirPods Firmware 5.0+5A374 → 8.1+8B28`
+  - `AirPods Firmware 5.0+5A374 → 9.1+9B47`
 - **Traits**
   -  `audio.active-noise-cancellation`
   -  `audio.spatial`
@@ -136,7 +136,7 @@
 - **Year**: `2024`
 - **Chip**: `Apple H2`
 - **Software**
-  - `AirPods Firmware 7.0+7A291 → 8.1+8B21`
+  - `AirPods Firmware 7.0+7A291 → 9.1+9B47`
 - **Traits**
   -  `audio.active-noise-cancellation`
   -  `audio.spatial`
@@ -167,7 +167,7 @@
 - **Year**: `2025`
 - **Chip**: `Apple H2`
 - **Software**
-  - `AirPods Firmware 8.0+8A354 → 8.1+8B30`
+  - `AirPods Firmware 8.0+8A354 → 9.1+9B47`
 - **Traits**
   -  `audio.active-noise-cancellation`
   -  `audio.spatial`
@@ -182,13 +182,31 @@
   -  `AirPodsPro1,3`
   -  `Device1,8231`
 
+## AirPods Max 2
+- **Family**: `AirPods`
+- **Generation**: `2`
+- **Year**: `2026`
+- **Chip**: `Apple H2`
+- **Software**
+  - `AirPods Firmware 8.4+8E246 → 9.1+9B47`
+- **Traits**
+  -  `audio.active-noise-cancellation`
+  -  `audio.spatial`
+- **Internal Names**
+  -  `B515dAP`
+- **A Numbers**
+  -  `A3454`
+- **Identifiers**
+  -  `AirPodsMax1,2`
+  -  `Device1,8237`
+
 ## AirPods 5
 - **Family**: `AirPods`
 - **Generation**: `5`
 - **Year**: `2026`
 - **Chip**: `Apple H2`
 - **Software**
-  - `AirPods Firmware 8.1+8B21 → 8.4+8E258`
+  - `AirPods Firmware 9.0+9A350 → 9.1+9B47`
 - **Traits**
   -  `audio.active-noise-cancellation`
   -  `audio.spatial`

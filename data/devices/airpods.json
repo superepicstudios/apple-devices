@@ -104,9 +104,9 @@
             { "$ref": "../traits.json#/audio/anc" },
             { "$ref": "../traits.json#/audio/spatial" }
         ],
-        "internal_names": ["B515AP"],
+        "internal_names": ["B515AP", "B515cAP"],
         "a_numbers": ["A2096", "A3184"],
-        "ids": ["AirPodsMax1,1", "AirPodsMax1,2", "iProd8,6", "Device1,8202", "Device1,8223"]
+        "ids": ["AirPodsMax1,1", "Device1,8202", "Device1,8223", "iProd8,6"]
     },
     {
         "name": "AirPods",
@@ -148,8 +148,7 @@
             {
                 "$ref": "../software/airpods.json#/airpods-fw",
                 "device_version": {
-                    "min": "5.0+5A374",
-                    "max": "8.1+8B28"
+                    "min": "5.0+5A374"
                 }
             }
         ],
@@ -175,8 +174,7 @@
             {
                 "$ref": "../software/airpods.json#/airpods-fw",
                 "device_version": {
-                    "min": "7.0+7A291",
-                    "max": "8.1+8B21"
+                    "min": "7.0+7A291"
                 }
             }
         ],
@@ -202,8 +200,7 @@
             {
                 "$ref": "../software/airpods.json#/airpods-fw",
                 "device_version": {
-                    "min": "8.0+8A354",
-                    "max": "8.1+8B30"
+                    "min": "8.0+8A354"
                 }
             }
         ],
@@ -214,6 +211,32 @@
         "internal_names": ["B788AP"],
         "a_numbers": ["A3063", "A3064", "A3065", "A3122"],
         "ids": ["AirPodsPro1,3", "Device1,8231"]
+    },
+    {
+        "name": "AirPods Max 2",
+        "year": 2026,
+        "gen": 2,
+        "family": {
+            "$ref": "../family.json#/airpods"
+        },
+        "chip": {
+            "$ref": "../chips/h.json#/h2"
+        },
+        "software": [
+            {
+                "$ref": "../software/airpods.json#/airpods-fw",
+                "device_version": {
+                    "min": "8.4+8E246"
+                }
+            }
+        ],
+        "traits": [
+            { "$ref": "../traits.json#/audio/anc" },
+            { "$ref": "../traits.json#/audio/spatial" }
+        ],
+        "internal_names": ["B515dAP"],
+        "a_numbers": ["A3454"],
+        "ids": ["AirPodsMax1,2", "Device1,8237"]
     },
     {
         "name": "AirPods 5",
@@ -229,7 +252,7 @@
             {
                 "$ref": "../software/airpods.json#/airpods-fw",
                 "device_version": {
-                    "min": "8.1+8B21"
+                    "min": "9.0+9A350"
                 }
             }
         ],
