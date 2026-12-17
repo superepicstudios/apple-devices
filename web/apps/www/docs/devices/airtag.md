@@ -6,7 +6,7 @@
 - **Year**: `2021`
 - **Chip**: `Apple U1`
 - **Software**
-  - `AirTag Firmware 1.0.225 → 3.0.49`
+  - `AirTag Firmware 1.0.225 → 2.0.73`
 - **Internal Names**
   -  `B389AP`
 - **A Numbers**
