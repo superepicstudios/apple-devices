@@ -198,6 +198,7 @@
   -  `A3454`
 - **Identifiers**
   -  `AirPodsMax1,2`
+  -  `AirPods3,6`
   -  `Device1,8237`
 
 ## AirPods 5
@@ -218,8 +219,12 @@
   -  `A3530`
   -  `A3531`
   -  `A3532`
+  -  `A3533`
   -  `A3439`
   -  `A3440`
+  -  `A3441`
 - **Identifiers**
   -  `AirPods3,7`
   -  `AirPods3,8`
+  -  `Device1,8240`
+  -  `Device1,8246`

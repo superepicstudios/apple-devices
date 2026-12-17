@@ -236,7 +236,7 @@
         ],
         "internal_names": ["B515dAP"],
         "a_numbers": ["A3454"],
-        "ids": ["AirPodsMax1,2", "Device1,8237"]
+        "ids": ["AirPodsMax1,2", "AirPods3,6", "Device1,8237"]
     },
     {
         "name": "AirPods 5",
@@ -261,7 +261,7 @@
             { "$ref": "../traits.json#/audio/spatial" }
         ],
         "internal_names": ["B868EAP", "B868MAP"],
-        "a_numbers": ["A3529", "A3530", "A3531", "A3532", "A3439", "A3440"],
-        "ids": ["AirPods3,7", "AirPods3,8"]
+        "a_numbers": ["A3529", "A3530", "A3531", "A3532", "A3533", "A3439", "A3440", "A3441"],
+        "ids": ["AirPods3,7", "AirPods3,8", "Device1,8240", "Device1,8246"]
     }
 ]
